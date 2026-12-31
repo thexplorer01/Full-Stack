@@ -1,4 +1,24 @@
-# Welcome to Sigma's Web Development Course - Hindi Web Development Tutorials! 🚀
+# Full-Stack · Course reference
+
+This is my fork of [CodeWithHarry's Sigma Web Development Course](https://github.com/CodeWithHarry/Sigma-Web-Dev-Course). The video folders contain course examples. They are independent lessons, each with its own setup.
+
+## Try one React example
+
+[Video 106](Video%20106/first-app/src/App.jsx) composes a navigation bar, four cards and a footer. With Node.js and npm installed, run the following from the repository root.
+
+```bash
+cd "Video 106/first-app"
+npm ci
+npm run dev
+```
+
+Open the local address printed by Vite. Change one card title to see how a prop reaches the component. Other lessons may have different dependencies.
+
+---
+
+## Original course notes
+
+### Welcome to Sigma's Web Development Course - Hindi Web Development Tutorials! 🚀
 
 ## What's Inside:
 
